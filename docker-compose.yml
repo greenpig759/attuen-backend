@@ -1,0 +1,24 @@
+# 개발용 세팅
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: attune-postgres
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: root
+      POSTGRES_PASSWORD: rootpassword
+      POSTGRES_DB: attune_db
+      TZ: Asia/Seoul
+    volumes:
+      - ./db/data:/var/lib/postgresql/data
+    restart: always
+
+  redis:
+    image: redis:alpine
+    container_name: attune-redis
+    ports:
+      - "6379:6379"
+    restart: always
+
