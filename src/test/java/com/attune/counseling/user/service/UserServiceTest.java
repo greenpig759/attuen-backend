@@ -3,7 +3,7 @@ package com.attune.counseling.user.service;
 import com.attune.counseling.user.dto.UserCreateRequest;
 import com.attune.counseling.user.entity.User;
 import com.attune.counseling.user.repository.UserRepository;
-import com.attune.counseling.util.RedisUtil;
+import com.attune.counseling.common.util.RedisUtil;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;

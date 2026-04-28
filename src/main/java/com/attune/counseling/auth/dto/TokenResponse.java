@@ -1,4 +1,4 @@
-package com.attune.counseling.jwt.dto;
+package com.attune.counseling.auth.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

@@ -12,7 +12,7 @@ spring:
 
   jpa:
     hibernate:
-      ddl-auto: update
+      ddl-auto: update # 운영 배포 시 수정할 것
     show-sql: true
     properties:
       hibernate:
@@ -29,6 +29,13 @@ spring:
           auth: true
           starttls:
             enable: true
+
+  data:
+    web:
+      pageable:
+        default-page-size: 10 # 기본값
+        max-page-size: 50 # 최대값을 50으로 설정
+
 
 jwt:
   secret: ${JWT_SECRET}

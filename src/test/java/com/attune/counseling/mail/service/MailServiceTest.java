@@ -1,7 +1,7 @@
 package com.attune.counseling.mail.service;
 
 import com.attune.counseling.user.repository.UserRepository;
-import com.attune.counseling.util.RedisUtil;
+import com.attune.counseling.common.util.RedisUtil;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
